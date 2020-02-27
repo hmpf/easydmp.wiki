@@ -1,2 +1,2 @@
-`Release checklist <checklist>`_
-`Release checklist <checklist>`_
+* `Release checklist <checklist>`_
+* `Logging in to the API with JWT <Logging-in-to-the-API-with-JWT>`_
