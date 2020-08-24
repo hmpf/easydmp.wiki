@@ -11,6 +11,7 @@ A formset is needed for multiple, number non-predetermined, rows of the same thi
 
 If each row just asks for a small set of single, predetermined things there is already a ChoiceQuestion (max one) or a MultipleChoiceOneTextQuestion and the CannedAnswer model. If there more than ten predetermined things consider using one of the EEStore question types.
 
+--------------
 Formset extras
 --------------
 
@@ -18,6 +19,11 @@ A formset factory has the extra parameters `min_num`, `max_num`, `validate_min` 
 validate_min will be automatically forced to False.
 
 The parameter `can_order` has no effect as of yet since it needs support in the html-template and is not used. While `can_delete` is used, deletion needs an overhaul, it breaks easily.
+
+A way to make the formset widget
+--------------------------------
+
+If you make a standard form for all the fields and instanciate it, eg. with ``print(form)``, you'll have all the field definitions to put into the html. Then reuse the field definitions in a subclass of MultiValueField.
 
 How to make the different types
 ===============================
